@@ -27,7 +27,9 @@ The largest observed cases are `s1004` Quiz 3 (4 started days), `s1008` HW2 (3),
 
 The syllabus ordering is explicit: "Apply these rules in this order," then R9 is step 3 and R11 is step 5: "After steps 1 to 4, drop... from the quizzes that count." I therefore count a past-due missing quiz as its R9 zero before the drop.
 
-Sensitivity run: treating missing zeros as eligible versus excluding zeros from the two-quiz threshold produced **0 changed quiz percentages and 0 changed current grades**. Four students (`s1012`, `s1026`, `s1033`, `s1039`) have a changed threshold count only (5 versus 4); all still have at least two submitted graded quizzes. Tied minima occur for 18 active accounts; dropping the earliest due tied quiz gives a stable trace and identical arithmetic because quiz possible points are all 10.
+Sensitivity run: treating missing zeros as eligible versus excluding zeros from the two-quiz threshold produced **0 changed quiz percentages and 0 changed current grades**. Four students (`s1012`, `s1026`, `s1033`, `s1039`) have a changed threshold count only (5 versus 4); all still have at least two submitted graded quizzes.
+
+The materially different alternative keeps the R9 zero in the category but permits only submitted quizzes to be dropped. It changes four students: `s1012` 72.71 -> 66.29 (-6.42), `s1026` 88.23 -> 83.73 (-4.50), `s1033` 79.23 -> 74.73 (-4.50), and `s1039` 69.67 -> 68.17 (-1.50). The mean absolute change is 0.36 points across all 47 students, 4.23 among the four moved students, and the maximum is 6.42. Tied minima occur for 18 active accounts; dropping the earliest due tied quiz gives a stable trace and identical arithmetic because quiz possible points are all 10.
 
 ## B4. Question coverage
 
