@@ -32,7 +32,7 @@ def main():
                     submitted=min(z[0] for p in parts for z in p); value=sum(latest.get((sid,qid),p[0][1]) for (qid,_),p in zip(Q[aid],parts)); value-=min(math.ceil(max(0,(submitted-due).total_seconds())/86400)*rules['late_penalty_per_started_day'],rules['late_penalty_cap'])*maxp; keep=True
             else:
                 sub=S.get((sid,aid)); keep=sub is None or sub[1] is not None; value=0 if sub is None else (sub[1] or 0)
-                if keep and sub[0]>due: value-=min(math.ceil((sub[0]-due).total_seconds()/86400)*rules['late_penalty_per_started_day'],rules['late_penalty_cap'])*maxp
+                if sub is not None and keep and sub[0]>due: value-=min(math.ceil((sub[0]-due).total_seconds()/86400)*rules['late_penalty_per_started_day'],rules['late_penalty_cap'])*maxp
             if keep: cat[kind].append([aid,value,maxp,due])
         quiz=cat['quiz']
         if len(quiz)>=rules['minimum_quizzes_for_drop']: quiz.pop(min(range(len(quiz)),key=lambda i:(quiz[i][1]/quiz[i][2],quiz[i][3],quiz[i][0])))
