@@ -1,0 +1,17 @@
+# Every tunable grading value cites docs/syllabus_rules.md.
+as_of_utc: "2026-11-20 12:00:00" # R16
+category_weights: # R1-R3
+  quiz: 0.30
+  assignment: 0.40
+  midterm: 0.30
+late_penalty_per_started_day: 0.10 # R6-R8
+late_penalty_cap: 0.50 # R6
+drop_lowest_quizzes: 1 # R11
+minimum_quizzes_for_drop: 2 # R11
+excluded_student_ids: [s1100, s1101, s1102, s9001, s9002] # R15 + A6
+letter_cutoffs:
+  A: 90
+  B: 80
+  C: 70
+  D: 60
+  F: 0

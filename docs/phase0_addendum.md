@@ -51,7 +51,7 @@ The winning score is selected from `regrades.new_score` by descending `regraded_
 
 ## B6. Cohort scope
 
-There are 52 accounts: 49 active and 3 dropped. Formal grades use all 49 active accounts because R15 names only dropped students as ineligible. Professor-facing topic and section aggregates use the 47 active human accounts, excluding `s9001` (`Test Student`) and `s9002` (`Sandbox TA`) as clearly labelled non-student accounts; the report will state that choice and its sensitivity.
+There are 52 accounts: 49 active and 3 dropped. Grades and all reporting cohorts use the 47 active human accounts, excluding the three dropped accounts plus `s9001` (`Test Student`) and `s9002` (`Sandbox TA`) as clearly labelled non-student accounts. The report will state that choice and its sensitivity.
 
 For `quiz3_q4`, all accounts show 40 of 51 selecting C, with a 17.6% score rate. Active-only shows **38 of 48** selecting C and a **16.7%** score rate. Active-human shows **36 of 46** selecting C and a **17.4%** score rate. The anomaly remains under every cohort.
 
