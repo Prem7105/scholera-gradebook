@@ -12,6 +12,10 @@ These are arithmetic checks from the raw export, not calls to the grade engine. 
 | s1013 | HW2 missing = 0/100; midterm regrade `q8` 4 -> 5. | 73.95 | matches |
 | s1020 | HW1 missing = 0/100. | 74.52 | matches |
 | s1022 | HW3 missing = 0/100. | 63.17 | matches |
+| s1011 | Regrade `midterm_q9`: 1 -> 2; newest regrade value is used once. Quiz and assignment category rows are added as earned/possible, then multiplied by their configured weights. | 89.63 | matches |
+| s1002 | HW2 raw score receives a one-started-day 10-point deduction; all counted category earned/possible values use R12. | 77.03 | matches |
+| s1026 | Quiz 2 missing = 0/10 and is the quiz dropped under reading A; remaining four counted quizzes form the quiz category. | 88.23 | matches |
+| s1001 | Midterm was submitted with an ungraded part, so midterm is excluded and quiz/assignment weights rescale from 30/40 to 3/7 and 4/7. | 90.38 | matches |
 
 ## Missing past-due evidence
 

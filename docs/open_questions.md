@@ -1,5 +1,7 @@
 # Evidence ledger and open questions
 
+**Status summary:** (a), (b), (c), (d), (e), and (f) are resolved except the zero/minimum-two definition, which remains **ASSUMED**. The alternate-key, regrade-sum, late-rounding, cohort, and missing-assignment grade-impact sensitivity runs are **NOT DONE**; see `docs/sensitivity.md`.
+
 ## (a) PDF and README
 
 **Result: none.** I fetched `tmp/pdfs/assignment.pdf`, extracted all three pages with `pypdf`, and compared the text against `README.md`. The PDF adds only page headers and “Everything you need is in that repo, including this brief as its README.” It adds no requirement, filename, or deliverable. Sources: fetched PDF and `README.md`.
