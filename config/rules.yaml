@@ -9,6 +9,7 @@ late_penalty_cap: 0.50 # R6
 drop_lowest_quizzes: 1 # R11
 minimum_quizzes_for_drop: 2 # R11
 excluded_student_ids: [s1100, s1101, s1102, s9001, s9002] # R15 + A6
+missing_quiz_drop_sensitivity_students: [s1012, s1026, s1033, s1039] # A2; alternate reading changes grade
 letter_cutoffs:
   A: 90
   B: 80

@@ -86,6 +86,7 @@ def build():
             for r in by_student[sid]:
                 if r["category"]==c and r["counted"] and not r["dropped"] and v["possible"]: r["weighted_contribution"] = r["score_after_penalty"]/v["possible"]*weight*100
         pending=any(r["status"]=="ungraded" for r in by_student[sid]); provisional=pending or base<1
+        if sid in rules["missing_quiz_drop_sensitivity_students"]: flags.add("missing_quiz_drop_assumption")
         out={"student_id":sid,"grade":round(total*100,2),"letter":letter(total*100,rules["letter_cutoffs"]),"weights_used":";".join(f"{c}={categories[c]['weight']:.6f}" for c in categories),"provisional":str(provisional).lower(),"data_flags":";".join(sorted(flags))}
         for c,v in categories.items():
             out.update({f"{c}_earned":round(v["earned"],2),f"{c}_possible":round(v["possible"],2),f"{c}_weighted":round(v["pct"]*v["weight"]*100,2),f"{c}_used":v["used"],f"{c}_dropped":v["dropped"],f"{c}_missing":v["missing"],f"{c}_excused":0,f"{c}_late":v["late"],f"{c}_penalty_points":round(v["penalty"],2)})
