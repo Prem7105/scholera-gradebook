@@ -6,10 +6,10 @@
 
 ## (b) Syllabus wording
 
-- Time: “All times are in UTC. Grades are calculated as of the export time: **2026-11-20 12:00 UTC**.” Source: `data/syllabus.md`.
-- Quiz lateness: “For each day late, take off 10% of the item's possible points … up to 50%.” An earlier line says, “For a quiz or the midterm, the item's score is the sum of its question scores”; this establishes that quizzes are items. Source: `data/syllabus.md`.
-- Started days: “Any part of a day counts as a full day, so 1 minute late is 1 day late.” Source: `data/syllabus.md`.
-- Ordering: “Apply these rules in this order.” Missing work is step 3: “If an item's due date has passed and the student submitted nothing, it counts as 0.” Drop is step 5: “After steps 1 to 4, drop each student's single lowest quiz, by percentage, from the quizzes that count. Only do this if the student has at least 2 quizzes that count.” Source: `data/syllabus.md`.
+- Time: “All times are in UTC. Grades are calculated as of the export time: **2026-11-20 12:00 UTC**.” Source: `data/syllabus.md:23`; schema confirmation: `data/SCHEMA.md:28`.
+- Quiz lateness: “For each day late, take off 10% of the item's possible points … up to 50%.” An earlier line says, “For a quiz or the midterm, the item's score is the sum of its question scores”; this establishes that quizzes are items. Source: `data/syllabus.md:13-14`.
+- Started days: “Any part of a day counts as a full day, so 1 minute late is 1 day late.” Source: `data/syllabus.md:14`.
+- Ordering: “Apply these rules in this order.” Missing work is step 3: “If an item's due date has passed and the student submitted nothing, it counts as 0.” Drop is step 5: “After steps 1 to 4, drop each student's single lowest quiz, by percentage, from the quizzes that count. Only do this if the student has at least 2 quizzes that count.” Source: `data/syllabus.md:11,15,17`.
 - Zero and minimum: **ASSUMED.** The syllabus does not explicitly define whether R9's zero is a “quiz that counts.” This submission uses reading A because the zero is created before the ordered drop step.
 
 ## (c) Regrades
