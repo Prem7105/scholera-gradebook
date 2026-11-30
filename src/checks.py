@@ -39,7 +39,7 @@ def main():
     assert saved==actual,'Facts differ from current source/config: regenerate'
     assert before==[p.read_bytes() for p in paths],'Scenarios modified official files'
     audit(actual)
-    subprocess.run([sys.executable,'-m','pytest','-q'],cwd=ROOT,check=True)
+    subprocess.run([sys.executable,'-m','pytest','-q','tests'],cwd=ROOT,check=True)
     print('VERIFY PASS: source, independent, hand, scenarios, facts, contextual documents and synthetic tests.')
 
 if __name__=='__main__': main()
