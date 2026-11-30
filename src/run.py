@@ -1,18 +1,65 @@
 """Create grades.csv and trace/grade_trace.csv from the read-only export."""
 from __future__ import annotations
-import csv, math, os
+import csv, math, os, tempfile
 from collections import defaultdict
 from datetime import datetime, timedelta
 from pathlib import Path
 import duckdb, yaml
 
 ROOT = Path(__file__).resolve().parents[1]
+REQUIRED_CATEGORIES = {"quiz", "assignment", "midterm"}
+
+def validate_rules(rules):
+    """Reject a configuration that the syllabus engine cannot interpret safely."""
+    if not isinstance(rules, dict):
+        raise ValueError("Rules must be a mapping")
+    required = {"as_of_utc", "category_weights", "late_penalty_per_started_day",
+                "late_penalty_cap", "drop_lowest_quizzes",
+                "minimum_quizzes_for_drop", "excluded_student_ids",
+                "regrade_handling", "late_rounding", "deadline_offset_hours",
+                "export_offset_hours", "quiz3_q4_key", "cohort_scope",
+                "drop_reading", "zero_counts_for_minimum",
+                "missing_assignment_handling", "letter_cutoffs"}
+    missing = sorted(required - rules.keys())
+    if missing:
+        raise ValueError(f"Missing rule keys: {', '.join(missing)}")
+    try:
+        datetime.fromisoformat(str(rules["as_of_utc"]))
+    except ValueError as exc:
+        raise ValueError("as_of_utc must be an ISO datetime") from exc
+    weights = rules["category_weights"]
+    if set(weights) != REQUIRED_CATEGORIES:
+        raise ValueError("category_weights must contain exactly assignment, midterm, quiz")
+    if any(not isinstance(v, (int, float)) or not math.isfinite(v) or v < 0 for v in weights.values()):
+        raise ValueError("category_weights must be finite nonnegative numbers")
+    if not math.isclose(sum(weights.values()), 1.0, abs_tol=1e-9):
+        raise ValueError("category_weights must sum to 1")
+    for name in ("late_penalty_per_started_day", "late_penalty_cap"):
+        value = rules[name]
+        if not isinstance(value, (int, float)) or not math.isfinite(value) or not 0 <= value <= 1:
+            raise ValueError(f"{name} must be a finite fraction from 0 to 1")
+    for name in ("drop_lowest_quizzes", "minimum_quizzes_for_drop"):
+        if not isinstance(rules[name], int) or rules[name] < 0:
+            raise ValueError(f"{name} must be a nonnegative integer")
+    if rules["cohort_scope"] not in (47, 49, 52):
+        raise ValueError("cohort_scope must be 47, 49, or 52")
+    allowed = {"regrade_handling": {"latest", "sum_all"},
+               "late_rounding": {"ceiling", "floor", "fractional"},
+               "quiz3_q4_key": {"recorded", "alternate"},
+               "drop_reading": {"A", "B"},
+               "missing_assignment_handling": {"zero", "excluded"}}
+    for name, values in allowed.items():
+        if rules[name] not in values:
+            raise ValueError(f"{name} must be one of {', '.join(sorted(values))}")
+    return rules
 
 def load_rules(overrides=()):
     """Load the syllabus configuration, applying explicit dotted-key overrides."""
     with open(ROOT / "config" / "rules.yaml", encoding="utf-8") as f:
         rules = yaml.safe_load(f)
     for override in overrides:
+        if "=" not in override:
+            raise ValueError(f"Rule override must be key=value: {override}")
         key, value = override.split("=", 1)
         target = rules
         parts = key.split(".")
@@ -21,7 +68,7 @@ def load_rules(overrides=()):
         if parts[-1] not in target:
             raise ValueError(f"Unknown rule: {key}")
         target[parts[-1]] = yaml.safe_load(value)
-    return rules
+    return validate_rules(rules)
 
 def letter(grade, cutoffs):
     return next(name for name, cutoff in cutoffs.items() if grade >= cutoff)
@@ -134,8 +181,18 @@ def build(rules=None, out=None, write_outputs=True, database=None, write_trace=T
         grades.append(out)
     os.makedirs(ROOT / "trace",exist_ok=True)
     def write(path, data):
-        with open(path,"w",newline="",encoding="utf-8") as f:
-            w=csv.DictWriter(f,fieldnames=list(data[0])); w.writeheader(); w.writerows(data)
+        """Write one generated CSV atomically in its destination directory."""
+        path = Path(path)
+        tmp_name = None
+        try:
+            with tempfile.NamedTemporaryFile("w", newline="", encoding="utf-8",
+                                             dir=path.parent, delete=False) as f:
+                tmp_name = f.name
+                w=csv.DictWriter(f,fieldnames=list(data[0])); w.writeheader(); w.writerows(data)
+            os.replace(tmp_name, path)
+        finally:
+            if tmp_name and Path(tmp_name).exists():
+                Path(tmp_name).unlink()
     if write_outputs:
         path = Path(output_path) if output_path else ROOT / 'grades.csv'
         path.parent.mkdir(parents=True,exist_ok=True)

@@ -26,7 +26,7 @@ Simulations write only under `trace/scenarios/`; rerun `python main.py` to resto
 ## Deliverables
 
 - `grades.csv`: one current grade per reporting-cohort student, with category totals, weights, flags, and provisional status.
-- `trace/grade_trace.csv`: 47 × 11 item rows, including source IDs, regrade IDs, original/effective score, lateness, penalty, counting status, reason, drop reason, and contribution.
+- `trace/grade_trace.csv`: 47 by 11 item rows, including source IDs, regrade IDs, original/effective score, lateness, penalty, counting status, reason, drop reason, and contribution.
 - `explanations.md`, `student_view.md`, `professor_view.md`, `reply_to_professor.md`, and `REPORT.md`: required reviewer and audience pages.
 - `docs/data_problems.md`, `docs/sensitivity.md`, `docs/hand_checks.md`, and `docs/open_questions.md`: evidence and decisions.
 - `trace/facts.json`, `trace/sensitivity.csv`, `trace/question_quality.csv`, and `docs/source_checksums.txt`: generated verification inputs.

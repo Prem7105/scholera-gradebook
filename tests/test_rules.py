@@ -134,3 +134,14 @@ def test_simulation_isolation():
     before=[hashlib.sha256(p.read_bytes()).hexdigest() for p in paths]
     simulate('test_isolation',['late_penalty_per_started_day=0.05'])
     assert before==[hashlib.sha256(p.read_bytes()).hexdigest() for p in paths]
+
+@pytest.mark.parametrize('override,message',[
+    ('category_weights.quiz=0.2','sum to 1'),
+    ('late_rounding=calendar','late_rounding'),
+    ('cohort_scope=48','cohort_scope'),
+    ('unknown_rule=1','Unknown rule'),
+    ('drop_lowest_quizzes=-1','nonnegative integer'),
+])
+def test_invalid_rule_configuration_rejected(override,message):
+    # Invalid policy settings must fail before source records are interpreted.
+    with pytest.raises(ValueError,match=message): load_rules([override])

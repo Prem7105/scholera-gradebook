@@ -31,6 +31,11 @@ The production trace has one row for every reporting student and assessment. It 
 13. How does the independent check differ? It reads raw rows using loops and does not import production engine code.
 14. Why hand checks too? They test readable arithmetic from source rows, beyond two programs agreeing.
 15. What would you improve for production? Confirm policies, finish pending grading, secure access, and make response revisions explicit.
+16. Why DuckDB? The supplied export is already a DuckDB database, so read-only SQL avoids an unnecessary copy and keeps joins close to the source.
+17. Why Python around SQL? Python keeps the rule configuration, CSV lineage output, document generation, and isolated scenarios readable in one small entry point.
+18. What happens with a new export? Run `python main.py validate` first. Source checks intentionally fail if a file changes, so refresh the approved source manifest and rerun profiling before publishing new grades.
+19. How are category weights redistributed? Only when an entire category has no counted item. A pending Homework 3 changes the assignment denominator but does not rescale category weights when other assignments count.
+20. What did the final audit change? It separated independent constants from engine configuration, restricted test discovery to tracked tests, validates rules before use, and uses atomic replacement for each generated CSV.
 
 ## Next work with more time
 
