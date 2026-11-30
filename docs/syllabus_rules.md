@@ -27,7 +27,7 @@ marked **ASSUMED**.
 | ID | Case | Decision and reason |
 |---|---|---|
 | A1 | Assignment scoring | **ASSUMED.** Assignments have no question rows; `SCHEMA.md` says their `score` is stored on `assignment_submissions`. Use that score, then R6. |
-| A2 | A missing quiz and R11's "quizzes that count" | Treat R9's zero as a counting quiz before R11. The ordered instruction says apply steps 1-4 before dropping. The alternate reading is measured in `docs/phase0_addendum.md`. |
+| A2 | A missing quiz and R11's "quizzes that count" | Treat R9's zero as a counting quiz before R11. The ordered instruction says apply steps 1-4 before dropping. The alternate reading is measured in `docs/sensitivity.md`. |
 | A3 | Tied lowest quizzes | **ASSUMED.** Drop the earliest due tied quiz for a deterministic trace. Every quiz has the same possible points, so this changes no numeric grade. There are 18 active students with tied minima. |
 | A4 | Multiple assignment submissions | **ASSUMED, no current impact.** No student has more than one submission for an assignment. If one appears later, flag it rather than silently choose a row. |
 | A5 | Response-row duplicates after regrades | **ASSUMED from R5 plus data evidence.** Use the latest `regrades` score once. Six duplicated response pairs are revised copies, not extra questions. |

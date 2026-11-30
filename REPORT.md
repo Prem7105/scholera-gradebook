@@ -16,7 +16,7 @@ Summing regrade writebacks is a confirmed double-counting risk. The alternative 
 
 ## How I checked the work
 
-The independent loop implementation reads raw tables without importing the engine. It matches every eligible grade. Hand arithmetic uses raw question and assignment rows, manually entered category totals, and exact fraction checks. Synthetic fixtures cover boundaries, duplicates, drops, exclusions and rescaling. Verification checks deterministic bytes, trace totals, eligibility, source hashes, scenarios and generated document equality against structured facts. See `docs/hand_checks.md`, `tests/test_rules.py` and `docs/self_review.md`.
+The independent loop implementation reads raw tables without importing the engine. It matches every eligible grade. Hand arithmetic uses raw question and assignment rows, manually entered category totals, and exact fraction checks. Synthetic fixtures cover boundaries, duplicates, drops, exclusions and rescaling. Verification checks deterministic bytes, trace totals, eligibility, source hashes, scenarios and generated document equality against structured facts. See `docs/hand_checks.md` and `tests/test_rules.py`.
 
 ## Decisions and assumptions
 
