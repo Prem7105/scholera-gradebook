@@ -10,3 +10,5 @@
 
 - I reused `out` for both the output-path argument and a grade dictionary. The first run of `python -m src.run` raised a TypeError before writing CSVs. Fixed by retaining the path as `output_path`; rerun and independent comparison are required below.
 - The earlier hand-check document called twelve rows matches without showing category arithmetic. Inspection found it could not substantiate that claim. Those labels are not verification evidence; they must be replaced with raw-row workings before submission.
+- A PDF comparison one-liner had an extra closing parenthesis. Python rejected it with SyntaxError; removing that parenthesis let the actual unified diff run. No comparison result was claimed from the failed command.
+- The earlier discrimination summary did not use the requested total-score grouping. The new source-only investigation ranks raw total graded points, with deterministic equal-sized end groups, and regenerates all question results. These diagnostic values must not be mixed with the older grouping results.

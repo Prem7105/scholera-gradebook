@@ -57,7 +57,6 @@ def collect():
 
 def main():
     evidence=collect()
-    (ROOT/'trace/source_evidence.json').write_text(json.dumps(evidence,default=str,indent=2)+'\n',encoding='utf-8')
     with (ROOT/'trace/question_quality.csv').open('w',newline='',encoding='utf-8') as f:
         w=csv.DictWriter(f,fieldnames=list(evidence['quality'][0]));w.writeheader();w.writerows(evidence['quality'])
     return evidence

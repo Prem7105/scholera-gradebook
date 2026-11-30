@@ -1,0 +1,18 @@
+{
+  "students_moved": 0,
+  "mean_absolute_change": 0.0,
+  "max_absolute_change": 0,
+  "moves": [],
+  "added": [
+    "s1100",
+    "s1101",
+    "s1102",
+    "s9001",
+    "s9002"
+  ],
+  "removed": [],
+  "class_mean": 73.337885,
+  "rules": [
+    "cohort_scope=52"
+  ]
+}

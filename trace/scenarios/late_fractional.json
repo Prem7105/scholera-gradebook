@@ -1,0 +1,103 @@
+{
+  "students_moved": 15,
+  "mean_absolute_change": 0.243191,
+  "max_absolute_change": 1.8,
+  "moves": [
+    {
+      "student_id": "s1002",
+      "old": 77.03,
+      "new": 78.21,
+      "difference": 1.18
+    },
+    {
+      "student_id": "s1003",
+      "old": 85.57,
+      "new": 85.86,
+      "difference": 0.29
+    },
+    {
+      "student_id": "s1004",
+      "old": 73.27,
+      "new": 74.22,
+      "difference": 0.95
+    },
+    {
+      "student_id": "s1008",
+      "old": 68.33,
+      "new": 68.69,
+      "difference": 0.36
+    },
+    {
+      "student_id": "s1009",
+      "old": 88.24,
+      "new": 88.55,
+      "difference": 0.31
+    },
+    {
+      "student_id": "s1013",
+      "old": 73.95,
+      "new": 74.45,
+      "difference": 0.5
+    },
+    {
+      "student_id": "s1017",
+      "old": 55.97,
+      "new": 56.58,
+      "difference": 0.61
+    },
+    {
+      "student_id": "s1020",
+      "old": 74.52,
+      "new": 74.99,
+      "difference": 0.47
+    },
+    {
+      "student_id": "s1022",
+      "old": 63.17,
+      "new": 64.26,
+      "difference": 1.09
+    },
+    {
+      "student_id": "s1025",
+      "old": 65.53,
+      "new": 66.1,
+      "difference": 0.57
+    },
+    {
+      "student_id": "s1029",
+      "old": 74.97,
+      "new": 75.69,
+      "difference": 0.72
+    },
+    {
+      "student_id": "s1031",
+      "old": 94.83,
+      "new": 95.55,
+      "difference": 0.72
+    },
+    {
+      "student_id": "s1034",
+      "old": 73.5,
+      "new": 75.3,
+      "difference": 1.8
+    },
+    {
+      "student_id": "s1035",
+      "old": 86.5,
+      "new": 87.35,
+      "difference": 0.85
+    },
+    {
+      "student_id": "s1041",
+      "old": 62.9,
+      "new": 63.91,
+      "difference": 1.01
+    }
+  ],
+  "added": [],
+  "removed": [],
+  "class_mean": 76.270213,
+  "rules": [
+    "late_rounding=fractional"
+  ]
+}

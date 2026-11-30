@@ -1,0 +1,55 @@
+{
+  "template_commit": "4bc2a5054531e155f72d836ab63169f16b49b911",
+  "files": [
+    {
+      "path": "data/assessments.csv",
+      "git_blob_sha256": "3594f4ad23e4261154fae56d8c7104a25f625eb4a3d39f8504e1de38ce194f30",
+      "checkout_sha256": "3594f4ad23e4261154fae56d8c7104a25f625eb4a3d39f8504e1de38ce194f30"
+    },
+    {
+      "path": "data/assignment_submissions.csv",
+      "git_blob_sha256": "ed3bdd8363d00924547639b02f57d0507132c4f570c67d6b426f8f88b5dbe852",
+      "checkout_sha256": "ed3bdd8363d00924547639b02f57d0507132c4f570c67d6b426f8f88b5dbe852"
+    },
+    {
+      "path": "data/enrollments.csv",
+      "git_blob_sha256": "5093a68aeb443414773dfb9c2f5ecf6aea7b0393ede532a8944b98bd1bb07f01",
+      "checkout_sha256": "5093a68aeb443414773dfb9c2f5ecf6aea7b0393ede532a8944b98bd1bb07f01"
+    },
+    {
+      "path": "data/gradebook.duckdb",
+      "git_blob_sha256": "f3c5d86b37a1b2be47cbb09a9213a4c49c3f28c920fa3afd9a8aaa6bece23213",
+      "checkout_sha256": "f3c5d86b37a1b2be47cbb09a9213a4c49c3f28c920fa3afd9a8aaa6bece23213"
+    },
+    {
+      "path": "data/questions.csv",
+      "git_blob_sha256": "5eb593714678dc0ce7d0171d61d6ba1c58b9202239f6a9c2c0b853d55995a214",
+      "checkout_sha256": "5eb593714678dc0ce7d0171d61d6ba1c58b9202239f6a9c2c0b853d55995a214"
+    },
+    {
+      "path": "data/regrades.csv",
+      "git_blob_sha256": "49fb96e27cdbdb746642b5e1e75c9f61b36dfda403ba504e6bf73e1567cc34d5",
+      "checkout_sha256": "49fb96e27cdbdb746642b5e1e75c9f61b36dfda403ba504e6bf73e1567cc34d5"
+    },
+    {
+      "path": "data/responses.csv",
+      "git_blob_sha256": "6a31ea48f968b6797caaf9bc14039072c3d404e06e3ba2686838ad9aa1396a0c",
+      "checkout_sha256": "6a31ea48f968b6797caaf9bc14039072c3d404e06e3ba2686838ad9aa1396a0c"
+    },
+    {
+      "path": "data/SCHEMA.md",
+      "git_blob_sha256": "ad4d8cf583405f51e48ba05e6a5b61c4069d54437698374cbccf6cd2a051a371",
+      "checkout_sha256": "a1c8ce429de79cd78a848e36463c6607c044a6b0e128c23cc8ad5df993c72b4d"
+    },
+    {
+      "path": "data/students.csv",
+      "git_blob_sha256": "e677ce95a80d07bf3f10ed0acd32265946e64fcc17dc8fa4d1e04ebe4c3198e9",
+      "checkout_sha256": "e677ce95a80d07bf3f10ed0acd32265946e64fcc17dc8fa4d1e04ebe4c3198e9"
+    },
+    {
+      "path": "data/syllabus.md",
+      "git_blob_sha256": "d371507cf0775a148e9740ce5fd6b76f96bf06ea14796e9b2fe5d48f3176212d",
+      "checkout_sha256": "8604399ac4294255e2a916e0c5b6b3bc957f0924e4b6b9f75094561e3b6d3277"
+    }
+  ]
+}

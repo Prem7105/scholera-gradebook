@@ -1,5 +1,5 @@
 .PHONY: grades verify
 grades:
-	python -m src.run
+	python main.py
 verify: grades
-	python -m src.checks
+	python main.py validate

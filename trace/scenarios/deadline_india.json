@@ -1,0 +1,121 @@
+{
+  "students_moved": 18,
+  "mean_absolute_change": 0.515532,
+  "max_absolute_change": 3.75,
+  "moves": [
+    {
+      "student_id": "s1001",
+      "old": 90.38,
+      "new": 89.31,
+      "difference": -1.07
+    },
+    {
+      "student_id": "s1003",
+      "old": 85.57,
+      "new": 84.23,
+      "difference": -1.34
+    },
+    {
+      "student_id": "s1004",
+      "old": 73.27,
+      "new": 72.52,
+      "difference": -0.75
+    },
+    {
+      "student_id": "s1007",
+      "old": 87.27,
+      "new": 85.93,
+      "difference": -1.34
+    },
+    {
+      "student_id": "s1013",
+      "old": 73.95,
+      "new": 71.95,
+      "difference": -2.0
+    },
+    {
+      "student_id": "s1017",
+      "old": 55.97,
+      "new": 55.22,
+      "difference": -0.75
+    },
+    {
+      "student_id": "s1018",
+      "old": 52.9,
+      "new": 49.15,
+      "difference": -3.75
+    },
+    {
+      "student_id": "s1019",
+      "old": 86.8,
+      "new": 86.05,
+      "difference": -0.75
+    },
+    {
+      "student_id": "s1021",
+      "old": 63.07,
+      "new": 61.73,
+      "difference": -1.34
+    },
+    {
+      "student_id": "s1022",
+      "old": 63.17,
+      "new": 62.42,
+      "difference": -0.75
+    },
+    {
+      "student_id": "s1027",
+      "old": 75.0,
+      "new": 73.93,
+      "difference": -1.07
+    },
+    {
+      "student_id": "s1028",
+      "old": 59.38,
+      "new": 58.31,
+      "difference": -1.07
+    },
+    {
+      "student_id": "s1029",
+      "old": 74.97,
+      "new": 73.63,
+      "difference": -1.34
+    },
+    {
+      "student_id": "s1033",
+      "old": 79.23,
+      "new": 77.9,
+      "difference": -1.33
+    },
+    {
+      "student_id": "s1040",
+      "old": 85.6,
+      "new": 84.85,
+      "difference": -0.75
+    },
+    {
+      "student_id": "s1041",
+      "old": 62.9,
+      "new": 60.9,
+      "difference": -2.0
+    },
+    {
+      "student_id": "s1044",
+      "old": 66.13,
+      "new": 65.38,
+      "difference": -0.75
+    },
+    {
+      "student_id": "s1047",
+      "old": 92.23,
+      "new": 90.15,
+      "difference": -2.08
+    }
+  ],
+  "added": [],
+  "removed": [],
+  "class_mean": 75.511489,
+  "rules": [
+    "deadline_offset_hours=-5.5"
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "students_moved": 4,
+  "mean_absolute_change": 1.060851,
+  "max_absolute_change": 16.8,
+  "moves": [
+    {
+      "student_id": "s1005",
+      "old": 80.4,
+      "new": 91.8,
+      "difference": 11.4
+    },
+    {
+      "student_id": "s1013",
+      "old": 73.95,
+      "new": 90.75,
+      "difference": 16.8
+    },
+    {
+      "student_id": "s1020",
+      "old": 74.52,
+      "new": 87.85,
+      "difference": 13.33
+    },
+    {
+      "student_id": "s1022",
+      "old": 63.17,
+      "new": 71.5,
+      "difference": 8.33
+    }
+  ],
+  "added": [],
+  "removed": [],
+  "class_mean": 77.087872,
+  "rules": [
+    "missing_assignment_handling=excluded"
+  ]
+}

@@ -34,6 +34,11 @@ def main():
             if item['student_id']==args.student_id: print(item)
     else:
         grades,trace=build()
+        from src.reports import main as reports
+        from src.register import main as register
+        from src.hand_checks import main as hand
+        register(reports())
+        hand()
         print(f'Wrote {len(grades)} grades and {len(trace)} item rows.')
 
 if __name__=='__main__': main()

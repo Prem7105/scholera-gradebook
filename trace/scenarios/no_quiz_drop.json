@@ -1,0 +1,295 @@
+{
+  "students_moved": 47,
+  "mean_absolute_change": 1.992128,
+  "max_absolute_change": 6.42,
+  "moves": [
+    {
+      "student_id": "s1001",
+      "old": 90.38,
+      "new": 87.81,
+      "difference": -2.57
+    },
+    {
+      "student_id": "s1002",
+      "old": 77.03,
+      "new": 75.53,
+      "difference": -1.5
+    },
+    {
+      "student_id": "s1003",
+      "old": 85.57,
+      "new": 84.67,
+      "difference": -0.9
+    },
+    {
+      "student_id": "s1004",
+      "old": 73.27,
+      "new": 72.07,
+      "difference": -1.2
+    },
+    {
+      "student_id": "s1005",
+      "old": 80.4,
+      "new": 79.2,
+      "difference": -1.2
+    },
+    {
+      "student_id": "s1006",
+      "old": 93.4,
+      "new": 92.2,
+      "difference": -1.2
+    },
+    {
+      "student_id": "s1007",
+      "old": 87.27,
+      "new": 86.07,
+      "difference": -1.2
+    },
+    {
+      "student_id": "s1008",
+      "old": 68.33,
+      "new": 67.13,
+      "difference": -1.2
+    },
+    {
+      "student_id": "s1009",
+      "old": 88.24,
+      "new": 87.81,
+      "difference": -0.43
+    },
+    {
+      "student_id": "s1010",
+      "old": 52.3,
+      "new": 52.0,
+      "difference": -0.3
+    },
+    {
+      "student_id": "s1011",
+      "old": 89.63,
+      "new": 88.13,
+      "difference": -1.5
+    },
+    {
+      "student_id": "s1012",
+      "old": 72.71,
+      "new": 66.29,
+      "difference": -6.42
+    },
+    {
+      "student_id": "s1013",
+      "old": 73.95,
+      "new": 70.8,
+      "difference": -3.15
+    },
+    {
+      "student_id": "s1014",
+      "old": 83.7,
+      "new": 82.2,
+      "difference": -1.5
+    },
+    {
+      "student_id": "s1015",
+      "old": 80.43,
+      "new": 78.93,
+      "difference": -1.5
+    },
+    {
+      "student_id": "s1016",
+      "old": 82.6,
+      "new": 81.4,
+      "difference": -1.2
+    },
+    {
+      "student_id": "s1017",
+      "old": 55.97,
+      "new": 53.27,
+      "difference": -2.7
+    },
+    {
+      "student_id": "s1018",
+      "old": 52.9,
+      "new": 50.2,
+      "difference": -2.7
+    },
+    {
+      "student_id": "s1019",
+      "old": 86.8,
+      "new": 83.8,
+      "difference": -3.0
+    },
+    {
+      "student_id": "s1020",
+      "old": 74.52,
+      "new": 74.07,
+      "difference": -0.45
+    },
+    {
+      "student_id": "s1021",
+      "old": 63.07,
+      "new": 60.67,
+      "difference": -2.4
+    },
+    {
+      "student_id": "s1022",
+      "old": 63.17,
+      "new": 61.07,
+      "difference": -2.1
+    },
+    {
+      "student_id": "s1023",
+      "old": 75.93,
+      "new": 73.53,
+      "difference": -2.4
+    },
+    {
+      "student_id": "s1024",
+      "old": 69.2,
+      "new": 67.4,
+      "difference": -1.8
+    },
+    {
+      "student_id": "s1025",
+      "old": 65.53,
+      "new": 64.33,
+      "difference": -1.2
+    },
+    {
+      "student_id": "s1026",
+      "old": 88.23,
+      "new": 83.13,
+      "difference": -5.1
+    },
+    {
+      "student_id": "s1027",
+      "old": 75.0,
+      "new": 70.29,
+      "difference": -4.71
+    },
+    {
+      "student_id": "s1028",
+      "old": 59.38,
+      "new": 56.38,
+      "difference": -3.0
+    },
+    {
+      "student_id": "s1029",
+      "old": 74.97,
+      "new": 73.47,
+      "difference": -1.5
+    },
+    {
+      "student_id": "s1030",
+      "old": 81.2,
+      "new": 79.4,
+      "difference": -1.8
+    },
+    {
+      "student_id": "s1031",
+      "old": 94.83,
+      "new": 93.93,
+      "difference": -0.9
+    },
+    {
+      "student_id": "s1032",
+      "old": 88.13,
+      "new": 86.33,
+      "difference": -1.8
+    },
+    {
+      "student_id": "s1033",
+      "old": 79.23,
+      "new": 74.13,
+      "difference": -5.1
+    },
+    {
+      "student_id": "s1034",
+      "old": 73.5,
+      "new": 71.4,
+      "difference": -2.1
+    },
+    {
+      "student_id": "s1035",
+      "old": 86.5,
+      "new": 85.0,
+      "difference": -1.5
+    },
+    {
+      "student_id": "s1036",
+      "old": 76.1,
+      "new": 75.2,
+      "difference": -0.9
+    },
+    {
+      "student_id": "s1037",
+      "old": 88.5,
+      "new": 86.4,
+      "difference": -2.1
+    },
+    {
+      "student_id": "s1038",
+      "old": 64.9,
+      "new": 63.4,
+      "difference": -1.5
+    },
+    {
+      "student_id": "s1039",
+      "old": 69.67,
+      "new": 66.07,
+      "difference": -3.6
+    },
+    {
+      "student_id": "s1040",
+      "old": 85.6,
+      "new": 83.8,
+      "difference": -1.8
+    },
+    {
+      "student_id": "s1041",
+      "old": 62.9,
+      "new": 60.8,
+      "difference": -2.1
+    },
+    {
+      "student_id": "s1042",
+      "old": 62.5,
+      "new": 60.4,
+      "difference": -2.1
+    },
+    {
+      "student_id": "s1043",
+      "old": 80.23,
+      "new": 78.73,
+      "difference": -1.5
+    },
+    {
+      "student_id": "s1044",
+      "old": 66.13,
+      "new": 64.93,
+      "difference": -1.2
+    },
+    {
+      "student_id": "s1045",
+      "old": 64.07,
+      "new": 63.47,
+      "difference": -0.6
+    },
+    {
+      "student_id": "s1046",
+      "old": 73.17,
+      "new": 72.27,
+      "difference": -0.9
+    },
+    {
+      "student_id": "s1047",
+      "old": 92.23,
+      "new": 90.13,
+      "difference": -2.1
+    }
+  ],
+  "added": [],
+  "removed": [],
+  "class_mean": 74.034894,
+  "rules": [
+    "drop_lowest_quizzes=0"
+  ]
+}

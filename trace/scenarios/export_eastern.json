@@ -1,0 +1,12 @@
+{
+  "students_moved": 0,
+  "mean_absolute_change": 0.0,
+  "max_absolute_change": 0,
+  "moves": [],
+  "added": [],
+  "removed": [],
+  "class_mean": 76.027021,
+  "rules": [
+    "export_offset_hours=5"
+  ]
+}
