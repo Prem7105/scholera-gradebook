@@ -3,3 +3,6 @@ __pycache__/
 .DS_Store
 tmp/
 .pytest_cache/
+trace/source_evidence.json
+trace/scenarios/cli_simulation.*
+trace/scenarios/test_isolation.*

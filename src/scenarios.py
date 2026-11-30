@@ -34,7 +34,7 @@ def simulate(name, overrides):
     baseline,_=build(write_outputs=False)
     directory=ROOT/'trace'/'scenarios'
     directory.mkdir(parents=True,exist_ok=True)
-    new,_=build(load_rules(overrides),directory/(name+'.csv'))
+    new,_=build(load_rules(overrides),directory/(name+'.csv'),write_trace=False)
     result=compare(baseline,new)
     result['rules']=overrides
     (directory/(name+'.json')).write_text(json.dumps(result,indent=2)+'\n',encoding='utf-8')

@@ -60,10 +60,12 @@ Query: `SELECT * FROM assignment_submissions s JOIN assessments a USING(assessme
 | s1029 | hw3 | sub01611 | 84.0 | 1 | 10.0 | False |
 | s1031 | hw3 | sub01613 | 100.0 | 1 | 10.0 | False |
 | s1034 | hw1 | sub00288 | 76.0 | 3 | 30.000000000000004 | False |
+| s1034 | hw3 | sub01616 | None | 1 | 10.0 | False |
 | s1035 | hw3 | sub01617 | 92.0 | 2 | 20.0 | False |
 | s1041 | quiz1 | r000201;r000202;r000203;r000204;r000205 | 8.0 | 3 | 3.0000000000000004 | False |
 | s1041 | quiz2 | r000497;r000498;r000499;r000500;r000501 | 8.0 | 3 | 3.0000000000000004 | False |
-Total assessed penalty points before quiz drops: 174.00. Pending rows are excluded, so their possible future penalties are not charged yet.
+| s1041 | hw3 | sub01623 | None | 1 | 10.0 | False |
+Total assessed penalty points before quiz drops: 194.00. Pending rows are excluded, so their possible future penalties are not charged yet.
 
 ## A4: Regrade writeback duplicates
 

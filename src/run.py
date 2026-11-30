@@ -1,4 +1,4 @@
-"""Create grades.csv and output/grade_trace.csv from the read-only export."""
+"""Create grades.csv and trace/grade_trace.csv from the read-only export."""
 from __future__ import annotations
 import csv, math, os
 from collections import defaultdict
@@ -26,7 +26,7 @@ def load_rules(overrides=()):
 def letter(grade, cutoffs):
     return next(name for name, cutoff in cutoffs.items() if grade >= cutoff)
 
-def build(rules=None, out=None, write_outputs=True, database=None):
+def build(rules=None, out=None, write_outputs=True, database=None, write_trace=True):
     output_path = out
     rules = rules or load_rules(); cutoff = datetime.fromisoformat(rules["as_of_utc"]) + timedelta(hours=rules["export_offset_hours"])
     con = duckdb.connect(str(database or ROOT / "data" / "gradebook.duckdb"), read_only=True)
@@ -88,7 +88,7 @@ def build(rules=None, out=None, write_outputs=True, database=None):
             if future: status='not_yet_due_excluded'
             if status == 'missing' and a['category'] == 'assignment' and rules['missing_assignment_handling'] == 'excluded': status='missing_excluded'
             days=0; penalty=0.0
-            if status=="counted" and submitted > a["due"]:
+            if submitted and submitted > a["due"]:
                 days=math.ceil((submitted-a["due"]).total_seconds()/86400)
                 elapsed=(submitted-a['due']).total_seconds()/86400
                 if rules['late_rounding'] == 'floor': days=math.floor(elapsed)
@@ -140,7 +140,8 @@ def build(rules=None, out=None, write_outputs=True, database=None):
         path = Path(output_path) if output_path else ROOT / 'grades.csv'
         path.parent.mkdir(parents=True,exist_ok=True)
         write(path,grades)
-        write(path.with_name(path.stem+'_trace.csv') if output_path else ROOT / 'trace' / 'grade_trace.csv',trace)
+        if write_trace:
+            write(path.with_name(path.stem+'_trace.csv') if output_path else ROOT / 'trace' / 'grade_trace.csv',trace)
     return grades,trace
 if __name__ == "__main__":
     import argparse
