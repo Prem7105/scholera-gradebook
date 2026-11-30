@@ -1,0 +1,14 @@
+{
+  "s1004": {"quiz": [32,40], "assignment": [203,300], "midterm": [37,50], "hand_grade":73.27},
+  "s1007": {"quiz": [32,40], "assignment": [281,300], "midterm": [43,50], "hand_grade":87.27},
+  "s1012": {"quiz": [30,40], "assignment": [213,300], "midterm": [0,0], "hand_grade":72.71},
+  "s1018": {"quiz": [26,40], "assignment": [122,200], "midterm": [15,50], "hand_grade":52.90},
+  "s1005": {"quiz": [40,40], "assignment": [171,300], "midterm": [46,50], "hand_grade":80.40},
+  "s1013": {"quiz": [37,40], "assignment": [84,200], "midterm": [49,50], "hand_grade":73.95},
+  "s1020": {"quiz": [35,40], "assignment": [200,300], "midterm": [36,50], "hand_grade":74.52},
+  "s1022": {"quiz": [30,40], "assignment": [125,300], "midterm": [40,50], "hand_grade":63.17},
+  "s1011": {"quiz": [34,40], "assignment": [283,300], "midterm": [44,50], "hand_grade":89.63},
+  "s1002": {"quiz": [34,40], "assignment": [247,300], "midterm": [31,50], "hand_grade":77.03},
+  "s1026": {"quiz": [34,40], "assignment": [259,300], "midterm": [47,50], "hand_grade":88.23},
+  "s1001": {"quiz": [36,40], "assignment": [272,300], "midterm": [0,0], "hand_grade":90.38}
+}

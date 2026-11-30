@@ -26,10 +26,10 @@ def load_rules(overrides=()):
 def letter(grade, cutoffs):
     return next(name for name, cutoff in cutoffs.items() if grade >= cutoff)
 
-def build(rules=None, out=None, write_outputs=True):
+def build(rules=None, out=None, write_outputs=True, database=None):
     output_path = out
     rules = rules or load_rules(); cutoff = datetime.fromisoformat(rules["as_of_utc"]) + timedelta(hours=rules["export_offset_hours"])
-    con = duckdb.connect(str(ROOT / "data" / "gradebook.duckdb"), read_only=True)
+    con = duckdb.connect(str(database or ROOT / "data" / "gradebook.duckdb"), read_only=True)
     rows = lambda sql: con.execute(sql).fetchall()
     excluded = set(rules["excluded_student_ids"])
     enrollment = rows("SELECT student_id,status FROM enrollments ORDER BY student_id")
@@ -49,6 +49,7 @@ def build(rules=None, out=None, write_outputs=True):
         response[(sid,qid)].append((rid,submitted,None if score is None else float(score),graded))
     assignments = {}
     for rid,sid,aid,submitted,score,graded in rows("SELECT submission_id,student_id,assessment_id,submitted_at,score,graded_at FROM assignment_submissions"):
+        if (sid,aid) in assignments: raise ValueError(f'Multiple assignment submissions: {sid}/{aid}')
         assignments[(sid,aid)] = (rid,submitted,None if score is None else float(score),graded)
 
     trace=[]
@@ -77,6 +78,9 @@ def build(rules=None, out=None, write_outputs=True):
                             raw += value
                         status="counted"
                     if any(len(rs)>1 for _,rs in found): flag.append("duplicate_regrade_response")
+                    for qid,rs in found:
+                        if len(rs)>1 and (sid,qid) not in regrades:
+                            raise ValueError(f'Unresolved duplicate responses: {sid}/{qid}')
             else:
                 sub=assignments.get((sid,aid))
                 if sub:
@@ -123,6 +127,8 @@ def build(rules=None, out=None, write_outputs=True):
         pending=any(r["status"]=="ungraded" for r in by_student[sid]); provisional=pending or base<1
         if any(r['dropped'] and r['status']=='missing' for r in by_student[sid]): flags.add("missing_quiz_drop_assumption")
         out={"student_id":sid,"grade":round(total*100,2),"letter":letter(total*100,rules["letter_cutoffs"]),"weights_used":";".join(f"{c}={categories[c]['weight']:.6f}" for c in categories),"provisional":str(provisional).lower(),"data_flags":";".join(sorted(flags))}
+        if not base:
+            out['grade']=None; out['letter']=''; out['data_flags']='undefined_no_counted_categories'
         for c,v in categories.items():
             out.update({f"{c}_earned":round(v["earned"],2),f"{c}_possible":round(v["possible"],2),f"{c}_weighted":round(v["pct"]*v["weight"]*100,2),f"{c}_used":v["used"],f"{c}_dropped":v["dropped"],f"{c}_missing":v["missing"],f"{c}_excused":0,f"{c}_late":v["late"],f"{c}_penalty_points":round(v["penalty"],2)})
         grades.append(out)
