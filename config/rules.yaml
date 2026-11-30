@@ -10,7 +10,16 @@ drop_lowest_quizzes: 1 # R11
 minimum_quizzes_for_drop: 2 # R11
 excluded_student_ids: [s1100, s1101, s1102, s9001, s9002] # R15 + A6
 missing_quiz_drop_sensitivity_students: [s1012, s1026, s1033, s1039] # A2; alternate reading changes grade
-letter_cutoffs:
+regrade_handling: latest # R5; sum_all is a deliberately incorrect sensitivity
+late_rounding: ceiling # R7
+deadline_offset_hours: 0 # R16; nonzero values deliberately misinterpret UTC deadlines
+export_offset_hours: 0 # R16; nonzero values deliberately misinterpret UTC export
+quiz3_q4_key: recorded # R4; alternate C is a sensitivity, not an established correction
+cohort_scope: 47 # A6; 49 includes non-students; 52 also includes dropped accounts
+drop_reading: A # R9 then R11; B limits drop eligibility to submitted quizzes
+zero_counts_for_minimum: true # R9 then R11
+missing_assignment_handling: zero # R9
+letter_cutoffs: # ASSUMED display bands only; syllabus defines no letter cutoffs
   A: 90
   B: 80
   C: 70

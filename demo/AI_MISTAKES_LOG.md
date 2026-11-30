@@ -6,3 +6,7 @@
 | An early exact-duplicate inspection query subtracted a count from itself. | The result was implausibly zero despite visible regrade pairs; query review found the formula error. | Replaced it with a grouped logical-duplicate query. |
 | An early coverage query joined response rows before counting expected questions, inflating expected midterm count to 11 for regraded students. | Validation against `questions` showed the midterm has 10 questions. | Counted expected questions in a separate relation and answered questions with `count(distinct question_id)`. |
 | I summarized nine missing active-student items as eleven. | Re-added the displayed category counts and re-ran the missing-item query. | Corrected all later work to nine and preserved the row-level list below. |
+# Continued implementation errors
+
+- I reused `out` for both the output-path argument and a grade dictionary. The first run of `python -m src.run` raised a TypeError before writing CSVs. Fixed by retaining the path as `output_path`; rerun and independent comparison are required below.
+- The earlier hand-check document called twelve rows matches without showing category arithmetic. Inspection found it could not substantiate that claim. Those labels are not verification evidence; they must be replaced with raw-row workings before submission.
