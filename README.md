@@ -224,16 +224,6 @@ scholera-gradebook/
 
 Core modules: [grading pipeline](src/run.py), [independent calculation](src/independent_check.py), and [policy scenarios](src/scenarios.py).
 
-## Design decisions and future scope
-
-- Preserve recorded scores until sufficient evidence supports a correction.
-- Document grading ambiguities and quantify alternatives rather than silently choosing a policy.
-- Separate missing work and pending grading from demonstrated learning difficulties.
-- Avoid public named rankings and small-section disclosure.
-- Treat grades as a fixed-export snapshot, not a prediction of final results. Letter bands are assumed display labels, not syllabus-defined grades.
-
-Next steps would include instructor confirmation of the suspicious question and quiz-drop interpretation, completion of pending grading, and registrar review of disclosure policies. A real deployment would require authentication and student-specific access controls; these Markdown reports do not implement them.
-
 ## Author
 
 **Prem Yadav** · [GitHub](https://github.com/Prem7105)
